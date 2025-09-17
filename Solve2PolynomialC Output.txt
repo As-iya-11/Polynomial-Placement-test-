@@ -1,0 +1,5 @@
+C:\Users\ADMIN\OneDrive\Documents\Placement test>java Solve2PolynomialC
+a = 1.00
+b = 0.00
+c = 3.00
+? Final value of c: 3.0
